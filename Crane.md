@@ -18,6 +18,7 @@ Så kunderna är oftast företag och festkommitér, men lämpar sig även för p
 
 privatpersoner och företag/festkommitér som vill boka bord/rum/lokal/uteservering/catering. men hemsidan är även bra för att ta reda på kommande event. man kan även ta reda på information och stämma företaget. vilket vi inte hoppas ni gör. kolla vad som serveras. hitta vägbeskrivning. beställa i förväg inför event tex buffer och liknande.
 
+kunden vill att vi ska göra en hemsida som är fin och den ska ge hans kunder möjligheten att se meny och allt i menyn, boka bord lokaler och tillställning, se uppkommande evenemang, se öppettider och sådan information, kunna kontakta dem, och att den ska ha en fin framsida/hemsida
 
 
 Olaf 42 år företags ägare (googlio konsulter byrå) som vill boka en heldag på cranes till sina anställda (21 stycken säpo konsulter vilket betyder att evenemanget måste vara hemligt) för att fira saker. Han bokar frukost lunch och middags buffé på hemsidan och beställer en öppen bar. På hemsidan står mail adressen till cranes ägare vilket är till för special fall som detta.
