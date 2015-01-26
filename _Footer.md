@@ -1,0 +1,3 @@
+Dokumentering:
+
+Vi började med att göra själva basen till hemsidan. Det har gått jätte bra och vi har lyckats att få hemsidan att se ut som våran mockup. I efter hand så har vi insätt att våran mockupp saknade större kontrast på till exemplet boka knappen, det har vi ändrat så att man kan se den bättre och så att det är det första man ser när man går in på hemsidan. Vi hade svårt att använda oss av stasis i början men tillslut så gicks det bra och vi lyckades använda oss av det massa skit. sedan insåg vi att mockup stavas med ett p inte 2
